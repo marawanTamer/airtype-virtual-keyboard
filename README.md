@@ -80,7 +80,11 @@ Open the shown URL, press **START**, allow the camera.
 
 ## Demo
 
-Live app: _add your Streamlit Cloud link here_
+## Demo
+
+Live app: [Open AirType](https://airtype-virtual-keyboard-bmizjyxq6ghnvfptqoucvf.streamlit.app/)
+
+![AirType demo](assets/demo.png)
 
 ## Model and dataset
 
