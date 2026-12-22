@@ -1,0 +1,8 @@
+streamlit==1.60.0
+streamlit-webrtc==0.79.1
+av==19.1.0
+mediapipe==0.10.21
+numpy==1.26.4
+opencv-contrib-python==4.11.0.86
+scikit-learn==1.10.0
+joblib==1.6.0
